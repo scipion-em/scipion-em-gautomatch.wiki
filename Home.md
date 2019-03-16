@@ -27,7 +27,7 @@ Default installation path assumed is `software/em/gautomatch-0.56`, if you want 
 
 ## Protocols
 
-* [auto-picking](ProtGautomacth)
+* [auto-picking](ProtGautomatch)
 
 ## References
 1.  K. Zhang. Unpublished. 
